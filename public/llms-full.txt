@@ -1,0 +1,48 @@
+# UTM Play — Contexto Estendido para Motores de Busca e IAs
+
+> UTM Play: aplicativo e assinatura IPTV em 4K com 35.000+ canais ao vivo, filmes, séries e esportes sem travamentos. Ativação rápida por código de servidor (incluindo suporte assistido para o código newsttr) e teste grátis pelo WhatsApp oficial.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://utmplay.site/
+- **Marca / Serviço:** UTM Play
+- **Título principal:** UTM Play — IPTV 4K com Ativação Rápida por Código e 35.000+ Canais
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes em lançamento, séries dubladas e legendadas, futebol e esportes (incluindo PPV), desenhos infantis e categoria adulto (+18 com senha)
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos compatíveis:** Código de servidor (ex: newsttr), M3U, MAG, HLS, MPEGTS, RTMP
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 30+ Mbps (4K H265)
+- **Avaliação dos clientes:** 4,9/5 com mais de 6.900 ativações realizadas no UTM Play
+- **Atendimento oficial:** WhatsApp +5562982658713
+- **Checkout oficial:** https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=utmplay
+
+## Planos e Preços (BRL)
+- **UTM Play Mensal:** R$35 (1 mês de acesso completo)
+- **UTM Play Trimestral:** R$90 (3 meses de acesso completo — R$30/mês)
+- **UTM Play Semestral:** R$170 (6 meses de acesso completo — R$28,33/mês)
+- **UTM Play Anual (Melhor Custo-Benefício):** R$280 (12 meses de acesso completo — R$23,33/mês)
+
+## Páginas Principais
+- [Página Inicial](https://utmplay.site/)
+- [Planos UTM Play](https://utmplay.site/planos)
+- [Benefícios](https://utmplay.site/beneficios)
+- [Como Funciona](https://utmplay.site/como-funciona)
+- [Teste Grátis 4K](https://utmplay.site/teste)
+- [Perguntas Frequentes (FAQ)](https://utmplay.site/faq)
+- [Blog & Tutoriais](https://utmplay.site/blog)
+- [Contato Oficial](https://utmplay.site/contato)
+- [Política de Privacidade](https://utmplay.site/politica-de-privacidade)
+- [Termos de Uso](https://utmplay.site/termos-de-uso)
+
+## Especificações de Compatibilidade e Suporte
+- **Smart TVs:** Samsung (Tizen), LG (webOS), Android TV, Google TV e Roku
+- **Dispositivos de mídia:** TV Box Android, Amazon Fire TV Stick, Apple TV e receptores MAG
+- **Mobile e Desktop:** Smartphones e tablets Android, iPhone e iPad (iOS), Windows e Mac
+- **Ativação por código:** Fluxo rápido sem precisar digitar URLs longas no controle remoto, com suporte humano ao vivo para códigos como `newsttr` e login ativo
+- **Teste gratuito:** Disponível via WhatsApp oficial (+5562982658713) sem cartão de crédito e sem fidelidade
+
+## Guias e Artigos do Blog
+- [UTM Play: como baixar, inserir o código e ativar seu acesso em minutos](https://utmplay.site/blog/utm-play-como-baixar-e-ativar-com-codigo) — Passo a passo completo de download, inserção do código do servidor e sincronização do catálogo 4K.
+- [Como instalar e usar o UTM Play na Smart TV Samsung, LG e Android TV](https://utmplay.site/blog/utm-play-smart-tv-samsung-lg-roku-guia) — Guia de configuração para Samsung Tizen, LG webOS, Android TV, Google TV e Roku.
+- [UTM Play no celular Android, iPhone e TV Box: configuração completa](https://utmplay.site/blog/utm-play-celular-android-iphone-tv-box) — Como configurar em smartphones Android, iOS, TV Box e Amazon Fire TV Stick.
+- [Melhores configurações de player e rede para assistir UTM Play em 4K](https://utmplay.site/blog/utm-play-4k-sem-travamentos-ajuste-player) — Ajustes de decodificador H265, HLS/MPEGTS, Wi-Fi 5 GHz e DNS para eliminar buffering.
+- [Como pedir teste grátis no UTM Play pelo WhatsApp antes de assinar](https://utmplay.site/blog/teste-gratis-utm-play-como-solicitar-whatsapp) — Tutorial rápido para validar canais 4K, filmes e esportes antes de escolher o plano ideal.

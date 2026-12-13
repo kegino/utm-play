@@ -1,0 +1,49 @@
+# UTM Play
+
+> UTM Play: aplicativo e assinatura IPTV em 4K com 35.000+ canais ao vivo, filmes, séries e esportes sem travamentos. Ativação rápida por código de servidor (incluindo suporte para o código newsttr) e teste grátis pelo WhatsApp oficial.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://utmplay.site/
+- **Marca / Serviço:** UTM Play
+- **Título principal:** UTM Play — IPTV 4K com Ativação Rápida por Código e 35.000+ Canais
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Aplicativo e assinatura de streaming IPTV com ativação rápida por código, canais ao vivo, filmes, séries, desenhos, esportes e categoria adulto (+18)
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Protocolos compatíveis:** Código de servidor (ex: newsttr com suporte assistido), M3U, MAG, HLS, MPEGTS, RTMP
+- **Internet recomendada:** 10 Mbps (HD), 15 Mbps (Full HD), 30+ Mbps (4K H265)
+- **Avaliação dos clientes:** 4,9/5 com mais de 6.900 ativações realizadas
+- **Atendimento oficial:** WhatsApp +5562982658713
+
+## Planos e Preços (BRL)
+- **UTM Play Mensal (1 mês):** R$35
+- **UTM Play Trimestral (3 meses):** R$90
+- **UTM Play Semestral (6 meses):** R$170
+- **UTM Play Anual (12 meses — Melhor Custo-Benefício):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://utmplay.site/)
+- [Planos UTM Play](https://utmplay.site/planos)
+- [Benefícios](https://utmplay.site/beneficios)
+- [Como Funciona](https://utmplay.site/como-funciona)
+- [Teste Grátis 4K](https://utmplay.site/teste)
+- [Perguntas Frequentes (FAQ)](https://utmplay.site/faq)
+- [Blog & Tutoriais](https://utmplay.site/blog)
+- [Contato Oficial](https://utmplay.site/contato)
+- [Política de Privacidade](https://utmplay.site/politica-de-privacidade)
+- [Termos de Uso](https://utmplay.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o UTM Play e como funciona a ativação por código?** O UTM Play é uma plataforma de acesso IPTV com mais de 35.000 canais ao vivo, filmes, séries e esportes em 4K. A ativação pode ser feita em poucos minutos inserindo o código do servidor (como o código newsttr com suporte assistido pelo WhatsApp) ou utilizando login rápido e lista M3U.
+- **Como solicitar um teste grátis do UTM Play em 4K?** Basta acessar o atendimento oficial no WhatsApp (+5562982658713) e informar seu dispositivo para receber o passo a passo e o acesso gratuito sem cartão de crédito.
+- **Em quais aparelhos o UTM Play funciona?** Compatível com Smart TVs Samsung (Tizen), LG (webOS), Android TV, Google TV, Roku, Amazon Fire TV Stick, TV Box Android, celulares Android, iPhone (iOS), computadores e receptores MAG.
+- **O UTM Play trava durante jogos ao vivo ou filmes em 4K?** Não. Utiliza servidores H265 com baixa latência no Brasil para manter estabilidade mesmo em horários de pico.
+
+## Guias e Artigos do Blog
+- [UTM Play: como baixar, inserir o código e ativar seu acesso em minutos](https://utmplay.site/blog/utm-play-como-baixar-e-ativar-com-codigo)
+- [Como instalar e usar o UTM Play na Smart TV Samsung, LG e Android TV](https://utmplay.site/blog/utm-play-smart-tv-samsung-lg-roku-guia)
+- [UTM Play no celular Android, iPhone e TV Box: configuração completa](https://utmplay.site/blog/utm-play-celular-android-iphone-tv-box)
+- [Melhores configurações de player e rede para assistir UTM Play em 4K](https://utmplay.site/blog/utm-play-4k-sem-travamentos-ajuste-player)
+- [Como pedir teste grátis no UTM Play pelo WhatsApp antes de assinar](https://utmplay.site/blog/teste-gratis-utm-play-como-solicitar-whatsapp)
+
+## Contexto Completo
+- [Versão estendida](https://utmplay.site/llms-full.txt)
