@@ -5,7 +5,7 @@ export const WHATSAPP_PHONE = "5562982658713";
 export const WHATSAPP_DISPLAY = "+55 62 98265-8713";
 
 export const CHECKOUT_URL =
-  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=kegino&site=utmplay";
+  "https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=gabriel&site=utmplay";
 
 export function whatsappUrl(keyword: string = "UTM Play"): string {
   const message = `Olá, gostaria de falar sobre o ${keyword}`;
