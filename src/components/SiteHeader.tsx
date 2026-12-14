@@ -34,7 +34,7 @@ export function SiteHeader() {
               width={36}
               height={36}
               decoding="async"
-              className="size-9 rounded-xl object-cover"
+              className="size-9 rounded-xl object-cover transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
           </span>
           <span className="tracking-tight">

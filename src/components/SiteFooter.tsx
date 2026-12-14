@@ -18,7 +18,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-xl object-cover"
+              className="size-9 rounded-xl object-cover transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               UTM <span className="text-[#F43F5E]">Play</span>
