@@ -24,7 +24,7 @@ const variants = {
   secondary:
     "bg-white text-[#18181B] border border-zinc-200 shadow-xs hover:bg-zinc-50 hover:border-zinc-300",
   whatsapp:
-    "bg-[#16A34A] text-white shadow-sm hover:bg-[#15803D]",
+    "bg-[#15803D] text-white shadow-sm hover:bg-[#166534]",
   ghost:
     "text-[#18181B] border border-zinc-200 bg-zinc-50/70 hover:bg-zinc-100",
   "dark-ghost":

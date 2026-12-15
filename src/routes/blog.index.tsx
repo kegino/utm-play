@@ -94,7 +94,7 @@ function BlogIndex() {
                 </p>
                 <div className="mt-5 flex items-center justify-between border-t border-zinc-100 pt-4 text-xs text-zinc-500">
                   <div className="flex items-center gap-2">
-                    <span>{new Date(post.date).toLocaleDateString("pt-BR")}</span>
+                    <span>{new Date(post.date).toLocaleDateString("pt-BR", { timeZone: "UTC" })}</span>
                     <span aria-hidden="true">•</span>
                     <span className="inline-flex items-center gap-1">
                       <Clock className="size-3" aria-hidden="true" /> {post.readTime}
